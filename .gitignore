@@ -3,3 +3,6 @@ __pycache__/
 *.dcd
 *.psf
 *.pdb
+build/
+dist/
+*.spec
